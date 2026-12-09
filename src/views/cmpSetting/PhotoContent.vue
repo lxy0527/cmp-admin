@@ -706,6 +706,7 @@ async function handleBatchDelete() {
 
 .replace-ext {
   font-size: 12px;
+  line-height: 16px;
   color: $text-secondary;
 }
 
